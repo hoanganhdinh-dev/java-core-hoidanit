@@ -4,7 +4,7 @@ public class Video20 {
 	public static void main(String[] args) {
 		int age = 20;
 		float height = 1.75f;
-		char grade = 'A';
+		char grade = 'B';
 		boolean isPassed = true;
 
 		System.out.println("Age: " + age);
